@@ -1,12 +1,12 @@
 # 📑 Full Technical Notes on Smart_Store Project
-  > ## A Modern C++ Item Management System with Undo/Redo, Multi-Format Persistence, Thread-Safety, and Schema Migration.
+   ## A Modern C++ Item Management System with Undo/Redo, Multi-Format Persistence, Thread-Safety, and Schema Migration.
  ![| A High-Performance, Modern C++ Item Manager for Inventory, Asset Tracking, and Data Persistence.](https://github.com/gem870/Smart_Store/blob/main/assets/smartImage.png)
 
 
 ### 🔷 Project Summary
-* Smart_Store is a robust, extensible, and modular C++20 framework designed to manage collections of arbitrary objects with support for advanced serialization, deserialization, schema versioning, and undo/redo state management.
+ ### * Smart_Store is a robust, extensible, and modular C++20 framework designed to manage collections of arbitrary objects with support for advanced serialization, deserialization, schema versioning, and undo/redo state management.
 
-* Its primary purpose is to serve as a core utility for inventory management, asset management, game editors, data modeling tools, and any application requiring flexible object storage with persistence and versioning.
+ ### * Its primary purpose is to serve as a core utility for inventory management, asset management, game editors, data modeling tools, and any application requiring flexible object storage with persistence and versioning.
 
 #
 
