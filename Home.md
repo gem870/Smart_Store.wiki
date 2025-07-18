@@ -118,7 +118,4 @@ Custom Types: Any user-defined class deriving from BaseItem and registered via r
 * Data analysis tools requiring reversible state management
 * Applications requiring cross-format data interoperability
 
-### Author & Contacts
-**Author: Emmanuel Chibuike Victor**
-#
 
