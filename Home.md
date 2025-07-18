@@ -1,5 +1,5 @@
 # 📑 Full Technical Notes on Smart_Store Project
-  ## A Modern C++ Item Management System with Undo/Redo, Multi-Format Persistence, Thread-Safety, and Schema Migration.
+  > ## A Modern C++ Item Management System with Undo/Redo, Multi-Format Persistence, Thread-Safety, and Schema Migration.
  ![| A High-Performance, Modern C++ Item Manager for Inventory, Asset Tracking, and Data Persistence.](https://github.com/gem870/Smart_Store/blob/main/assets/smartImage.png)
 
 
