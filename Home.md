@@ -59,6 +59,8 @@ Binary | ✅ | ✅ | Compact & fast
 
 #
 ### 🔷 Architecture Overview
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/file%20structure.PNG)
+##
 **Main Components:**
 
 Component | Role
