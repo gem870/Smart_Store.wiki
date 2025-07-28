@@ -1,4 +1,6 @@
-# 📑 Full Technical Notes on Smart_Store Project
+# 🛍️ Smart_Store
+
+## Technical Notes on Smart_Store Project
    ## A Modern C++ Item Management System with Undo/Redo, Multi-Format Persistence, Thread-Safety, and Schema Migration.
  ![| A High-Performance, Modern C++ Item Manager for Inventory, Asset Tracking, and Data Persistence.](https://github.com/gem870/Smart_Store/blob/main/assets/smartImage.png)
 
@@ -37,7 +39,7 @@
 
 ### Thread Safety
 * Mutex locks (std::lock_guard<std::mutex>) ensure safe concurrent access to the items container.
-* Read and write operations protected.
+* Read and write operations are protected.
 * Thread-safe API guarantees no race conditions during modification.
 
 ### * Schema Migration
@@ -88,13 +90,13 @@ Custom Types: Any user-defined class deriving from BaseItem and registered via r
 ### Why Thread-Safe?
 * Anticipates concurrent access in larger apps (UI threads, background saves).
 * Protects items against simultaneous reads/writes.
-* Why Schema Migration?
+
+### Why Schema Migration?
 * Long-term data safety.
 * Supports evolving application needs without breaking existing data.
 
 ### Why Undo/Redo?
 * Ideal for editor applications and asset tools.
-
 * Encourages experimentation with state safety.
 #
 ### 🔷 Technical Stack
