@@ -152,6 +152,8 @@ int main() {
     return 0;
 }
 ```
+### Output:
+![output image](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
 
 ### Integration
 - Add Smart_Store to your CMake project and link dependencies (`nlohmann::json`, `TinyXML2`).
