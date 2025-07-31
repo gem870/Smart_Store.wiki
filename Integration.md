@@ -1,0 +1,68 @@
+## How to integrate 🛍️Smart_Store.
+Use the following command to install Smart_Store in your root folder:
+```bash
+git clone https://github.com/gem870/Smart_Store.git
+```
+Create a **CMakeList.txt** file. Set up your CMake file to look like this for new users:
+
+```cpp
+cmake_minimum_required(VERSION 3.16)
+project(MyProject LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# Check if the C++ standard is set correctly
+add_subdirectory(Smart_Store)
+
+if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/src/main.cpp")
+    message(FATAL_ERROR " src/main.cpp not found!")
+else()
+    message(STATUS " Found src/main.cpp")
+endif()
+
+# Assuming Smart_Store builds a target named ItemManagerLib
+add_executable(MyProject src/main.cpp)
+
+target_link_libraries(MyProject PRIVATE ItemManagerLib)
+}
+```
+In your root folder, create a src folder with a file named **main.cpp** and paste the following code:
+```cpp
+#include "t_manager/ItemManager.h"
+
+int main() {
+  ItemManager manager;
+
+  manager.addItem(std::make_shared<int>(42), "item1");
+  manager.displayByTag("item1");
+
+  manager.exportToFile_CSV("backup.csv");
+
+  manager.undo();
+  manager.redo();
+
+  manager.removeByTag("item1");
+  manager.displayByTag("item1");
+
+  return 0;
+}
+```
+If completely set up, use the **Command Prompt**, **PowerShell**, or **WSL terminal** to build with the following commands:
+```bash
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
+# To output on the console.
+### For PowerShell or WSL terminal use:
+```bash
+./MyProject
+```
+### On the Command Prompt terminal, use:
+```bash
+MyProject
+```
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/getstared2.PNG)
