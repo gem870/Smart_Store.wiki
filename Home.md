@@ -157,7 +157,7 @@ int main() {
 
 ### Integration
 - Add Smart_Store to your CMake project and link dependencies (`nlohmann::json`, `TinyXML2`).
-- See README for installation steps.
+- [Integration guide](https://github.com/gem870/Smart_Store/wiki/Integration)
 
 ---
 
