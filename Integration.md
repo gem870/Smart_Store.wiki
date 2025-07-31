@@ -32,21 +32,18 @@ In your root folder, create a src folder with a file named **main.cpp** and past
 ```cpp
 #include "t_manager/ItemManager.h"
 
+struct MyType {
+    int value;
+    // ...
+};
+
 int main() {
-  ItemManager manager;
-
-  manager.addItem(std::make_shared<int>(42), "item1");
-  manager.displayByTag("item1");
-
-  manager.exportToFile_CSV("backup.csv");
-
-  manager.undo();
-  manager.redo();
-
-  manager.removeByTag("item1");
-  manager.displayByTag("item1");
-
-  return 0;
+    ItemManager manager;
+    manager.addItem(std::make_shared<MyType>(MyType{42}), "my_tag");
+    manager.displayByTag("my_tag");
+    manager.exportToFile_Json("data.json");
+    manager.undo();
+    return 0;
 }
 ```
 If completely set up, use the **Command Prompt**, **PowerShell**, or **WSL terminal** to build with the following commands:
@@ -65,4 +62,4 @@ cmake --build .
 ```bash
 MyProject
 ```
-![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/getstared2.PNG)
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
