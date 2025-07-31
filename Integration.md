@@ -62,4 +62,5 @@ cmake --build .
 ```bash
 MyProject
 ```
+### Output on console:
 ![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
