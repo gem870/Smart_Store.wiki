@@ -62,5 +62,7 @@ cmake --build .
 ```bash
 MyProject
 ```
+### File structure
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/integ-structure.PNG)
 ### Output on console:
-![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
+![Output](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
