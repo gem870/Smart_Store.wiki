@@ -67,3 +67,4 @@ MyProject
 ```
 ### Output on console:
 ![Output](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
+<b>>> If having a build error or segmentation fault, please reach out via email or GitHub issues.</b>
