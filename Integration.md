@@ -46,6 +46,9 @@ int main() {
     return 0;
 }
 ```
+### File structure
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/integ-structure.PNG)
+
 If completely set up, use the **Command Prompt**, **PowerShell**, or **WSL terminal** to build with the following commands:
 ```bash
 mkdir build
@@ -62,7 +65,5 @@ cmake --build .
 ```bash
 MyProject
 ```
-### File structure
-![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/integ-structure.PNG)
 ### Output on console:
 ![Output](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
