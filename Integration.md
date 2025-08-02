@@ -28,7 +28,7 @@ add_executable(MyProject src/main.cpp)
 target_link_libraries(MyProject PRIVATE ItemManagerLib)
 }
 ```
-In your root folder, create a src folder with a file named **main.cpp** and paste the following code:
+In your root folder, create a src folder with a file named **main.cpp** and paste any of the following code:
 ```cpp
 #include "t_manager/ItemManager.h"
 
@@ -43,6 +43,24 @@ int main() {
     manager.displayByTag("my_tag");
     manager.exportToFile_Json("data.json");
     manager.undo();
+    return 0;
+}
+```
+```cpp
+#include "t_manager/ItemManager.h"
+//For global storage of objects
+struct MyType {
+    int value;
+    // ...
+};
+
+int main() {
+    GlobalItemManager& globalManager = GlobalItemManager::getInstance();
+    ItemManager& gb_manager = globalManager.getItemManager();
+    gb_manager.addItem(std::make_shared<MyType>(MyType{42}), "my_tag");
+    gb_manager.displayByTag("my_tag");
+    gb_manager.exportToFile_Json("data.json");
+    gb_manager.undo();
     return 0;
 }
 ```
