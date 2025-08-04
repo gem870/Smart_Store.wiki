@@ -1,4 +1,4 @@
-### 🛍️ Smart_Store 
+**🛍️ Smart_Store**  
 _A Biological Architecture_
 ***
 **Development Guide**   
