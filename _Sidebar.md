@@ -1,5 +1,5 @@
-### 🛍️ Smart_Store
-`A Biological Architecture`  
+### `🛍️ Smart_Store`
+**A Biological Architecture** 
 
 **Development Guide**   
 - [Home](https://github.com/gem870/Smart_Store/wiki)  
