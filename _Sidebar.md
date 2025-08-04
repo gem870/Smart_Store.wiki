@@ -7,3 +7,5 @@
 - [Schema & Versioning](https://github.com/gem870/Smart_Store/wiki/Schema-&-Version)
 
 
+#
+>> If you encounter any issues and bugs, please reach out via email or GitHub issues.
