@@ -1,5 +1,5 @@
 ## 🛍️ Smart_Store
-### `>> Development Guide`  
+### `::| Development Guide |::`  
 - [Home](https://github.com/gem870/Smart_Store/wiki)  
 - [Integration](https://github.com/gem870/Smart_Store/wiki/Integration)  
 - [API Guide](https://github.com/gem870/Smart_Store/wiki/API)  
