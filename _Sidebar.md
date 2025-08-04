@@ -3,8 +3,10 @@
 - [Home](https://github.com/gem870/Smart_Store/wiki)  
 - [Integration](https://github.com/gem870/Smart_Store/wiki/Integration)  
 - [API Guide](https://github.com/gem870/Smart_Store/wiki/API)  
-- [EX/IM-Port files](https://github.com/gem870/Smart_Store/wiki/File-import-and-export) 
-- [Schema & Versioning](https://github.com/gem870/Smart_Store/wiki/Schema-&-Version)
+- [EX/IM-Port files](https://github.com/gem870/Smart_Store/wiki/File-import-and-export)  
+- [API Thread Guide](https://github.com/gem870/Smart_Store/wiki/Thread)  
+- [Schema & Versioning](https://github.com/gem870/Smart_Store/wiki/Schema-&-Version)  
+- [Global Storage guide](https://github.com/gem870/Smart_Store/wiki/Global-store)
 
 
 #
