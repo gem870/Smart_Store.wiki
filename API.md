@@ -361,7 +361,7 @@ int main() {
 ### The output:  
 ![output two](https://github.com/gem870/Smart_Store/blob/main/assets/two%20output.PNG)
 
-### This APIs are different methods of display item in the Smart_Store:
+### These APIs are different methods of displaying items in the Smart_Store:
 ```cpp
 #include "t_manager/ItemManager.h"
 #include "err_log/Logger.hpp"
