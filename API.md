@@ -443,7 +443,7 @@ int main() {
     manager.displayAllClasses();
     manager.displayByTag("Boy1");
     manager.displayByTag("Girl1");
-    std::vector<std::string> tags = {"Boy1", "Girl1"};
+    std::vector<std::string> tags = {"Boy1", "Girl1", "Ball"};
     manager.filterByTag(tags);
     manager.sortItemsByTag();
     manager.listRegisteredTypes();
