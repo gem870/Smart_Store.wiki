@@ -81,14 +81,15 @@ int main() {
     manager.addItem(Item2, "Girl1");
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to JSON file.", {});
 
+    manager.exportToFile_Json("items.json");
+    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
+    LOG_CONTEXT(LogLevel::INFO, "Importing all items from JSON file.", {});
+
     /* 
        The imports of each item are validated by ID — either self-defined or auto-generated.
        Hard-coded items that are not properly registered in the system will be discarded during import.
        Only items with valid registration and metadata are eligible for deserialization.
     */
-    manager.exportToFile_Json("items.json");
-    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
-    LOG_CONTEXT(LogLevel::INFO, "Importing all items from JSON file.", {});
     manager.importFromFile_Json("items.json");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from JSON file.", {});
@@ -196,14 +197,15 @@ int main() {
     manager.addItem(Item2, "Girl1");
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to XML file.", {});
 
-    /* 
+    manager.exportToFile_XML("items.xml");
+    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
+    LOG_CONTEXT(LogLevel::INFO, "Importing all items from XML file.", {});
+
+     /* 
         The imports of each item are validated by ID — either self-defined or auto-generated.
         Hard-coded items that are not properly registered in the system will be discarded during import.
         Only items with valid registration and metadata are eligible for deserialization.
     */
-    manager.exportToFile_XML("items.xml");
-    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
-    LOG_CONTEXT(LogLevel::INFO, "Importing all items from XML file.", {});
     manager.importFromFile_XML("items.xml");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from XML file.", {});
@@ -311,14 +313,15 @@ int main() {
     manager.addItem(Item2, "Girl1");
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to XML file.", {});
 
+    manager.exportToFile_Binary("items.bin");
+    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
+    LOG_CONTEXT(LogLevel::INFO, "Importing all items from Binary file.", {});
+
     /* 
        The imports of each item are validated by ID — either self-defined or auto-generated.
        Hard-coded items that are not properly registered in the system will be discarded during import.
        Only items with valid registration and metadata are eligible for deserialization.
     */
-    manager.exportToFile_Binary("items.bin");
-    std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
-    LOG_CONTEXT(LogLevel::INFO, "Importing all items from Binary file.", {});
     manager.importFromFile_Binary("items.bin");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from Binary file.", {});
