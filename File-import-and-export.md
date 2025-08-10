@@ -82,9 +82,9 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to JSON file.", {});
 
     /* 
-       The imports of each items are validated by ID, either self defined or auto-generated.
-       If items are hard-coded, they will be automatically be discarded.
-       Only those that are properly registered in the system will be imported.
+       The imports of each item are validated by ID — either self-defined or auto-generated.
+       Hard-coded items that are not properly registered in the system will be discarded during import.
+       Only items with valid registration and metadata are eligible for deserialization.
     */
     manager.exportToFile_Json("items.json");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
@@ -94,10 +94,6 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from JSON file.", {});
     
    /*
-    The imports of each item are validated by ID — either self-defined or auto-generated.
-    Hard-coded items that are not properly registered in the system will be discarded during import.
-    Only items with valid registration and metadata are eligible for deserialization.
-
     You might be wondering why `typeid` is used here.
     The `typeid` operator retrieves type information at runtime, which is critical for dynamic type checking.
     During single-object import, this ensures that the correct class type is used for deserialization.
@@ -201,9 +197,9 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to XML file.", {});
 
     /* 
-       The imports of each items are validated by ID, either self defined or auto-generated.
-       If items are hard-coded, they will be automatically be discarded.
-       Only those that are properly registered in the system will be imported.
+        The imports of each item are validated by ID — either self-defined or auto-generated.
+        Hard-coded items that are not properly registered in the system will be discarded during import.
+        Only items with valid registration and metadata are eligible for deserialization.
     */
     manager.exportToFile_XML("items.xml");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
@@ -213,10 +209,6 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from XML file.", {});
 
    /*
-    The imports of each item are validated by ID — either self-defined or auto-generated.
-    Hard-coded items that are not properly registered in the system will be discarded during import.
-    Only items with valid registration and metadata are eligible for deserialization.
-
     You might be wondering why `typeid` is used here.
     The `typeid` operator retrieves type information at runtime, which is critical for dynamic type checking.
     During single-object import, this ensures that the correct class type is used for deserialization.
@@ -320,9 +312,9 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Exporting all items to XML file.", {});
 
     /* 
-       The imports of each items are validated by ID, either self defined or auto-generated.
-       If items are hard-coded, they will be automatically be discarded.
-       Only those that are properly registered in the system will be imported.
+       The imports of each item are validated by ID — either self-defined or auto-generated.
+       Hard-coded items that are not properly registered in the system will be discarded during import.
+       Only items with valid registration and metadata are eligible for deserialization.
     */
     manager.exportToFile_Binary("items.bin");
     std::cout << "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\n";
@@ -332,10 +324,6 @@ int main() {
     LOG_CONTEXT(LogLevel::INFO, "Importing single object from Binary file.", {});
 
    /*
-    The imports of each item are validated by ID — either self-defined or auto-generated.
-    Hard-coded items that are not properly registered in the system will be discarded during import.
-    Only items with valid registration and metadata are eligible for deserialization.
-
     You might be wondering why `typeid` is used here.
     The `typeid` operator retrieves type information at runtime, which is critical for dynamic type checking.
     During single-object import, this ensures that the correct class type is used for deserialization.
