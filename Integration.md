@@ -1,5 +1,5 @@
 ## How to integrate 🛍️Smart_Store.  
-### `Clone the repo and start coding, no setup required.`   
+`Clone the repo and start coding, no setup required.`   
 Use the following command to install Smart_Store in your root folder:
 ```bash
 git clone https://github.com/gem870/Smart_Store.git
