@@ -64,7 +64,6 @@ This isn’t just engineering, it’s biological architecture. I wanted every in
 
 ## Architecture Overview
 ![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/file%20structure.PNG)
-![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/workflowwiki.PNG)
 
 **Main Components:**
 | Component         | Role                                                   |
@@ -129,6 +128,8 @@ This isn’t just engineering, it’s biological architecture. I wanted every in
 
 
 ---
+### Work flow in Smart_Store:
+![file structure](https://github.com/gem870/Smart_Store/blob/main/assets/workflowwiki.PNG)
 
 
 ---
