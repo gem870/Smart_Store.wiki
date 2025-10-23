@@ -27,7 +27,7 @@ endif()
 add_executable(MyProject src/main.cpp)
 
 target_link_libraries(MyProject PRIVATE ItemManagerLib)
-}
+
 ```
 In your root folder, create a src folder with a file named **main.cpp** and paste any of the following code:
 ```cpp
