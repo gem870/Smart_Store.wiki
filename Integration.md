@@ -76,7 +76,7 @@ cmake ..
 cmake --build .
 ```
 # To output on the console.
-### For PowerShell or WSL terminal use:
+### For PowerShell use:
 ```bash
 .\MyProject.exe
 ```
