@@ -78,11 +78,11 @@ cmake --build .
 # To output on the console.
 ### For PowerShell or WSL terminal use:
 ```bash
-./MyProject
+.\MyProject.exe
 ```
 ### On the Command Prompt terminal, use:
 ```bash
-MyProject
+MyProject.exe
 ```
 ### Output on console:
 ![Output](https://github.com/gem870/Smart_Store/blob/main/assets/getstart1.PNG)
